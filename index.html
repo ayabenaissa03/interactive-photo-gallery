@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Interactive Photo Gallery</h1>
+        <h2>Beautiful Places Around the World</h2>
+    </header>
+
+    <main>
+
+        <div id="image">
+            Hover over an image below to display here.
+        </div>
+
+        <div class="gallery">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                 alt="Beautiful green mountains surrounded by nature"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()">
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+                 alt="Blue ocean waves meeting a sandy beach"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()">
+
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600"
+                 alt="Night sky filled with beautiful stars"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()">
+
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600"
+                 alt="City buildings illuminated at night"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()">
+
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+                 alt="Peaceful lake surrounded by green trees"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()">
+
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+                 alt="Golden sunlight shining over a beautiful landscape"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()">
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Interactive Photo Gallery - 2026</p>
+    </footer>
+
+</body>
+</html>
